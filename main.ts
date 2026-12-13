@@ -45,6 +45,12 @@ function main(): void {
     fail("line must keep the patch-notes punchline");
   }
 
+  // Second pass after running it: paperwork and sleep are the
+  // everyday-life specifics, so guard them against a vaguer edit.
+  if (!lower.includes("paperwork, sleep")) {
+    fail("line must keep paperwork and sleep");
+  }
+
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
   const outPath = join(outDir, "entry.txt");
