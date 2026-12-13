@@ -1,0 +1,1 @@
+{"description":"One line: a two-star product review of being human, snacks are the only patch notes","license":"MIT","main":"main.ts","name":"human-product-review","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
